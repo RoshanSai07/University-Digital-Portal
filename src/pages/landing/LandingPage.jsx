@@ -91,7 +91,7 @@ const LandingPage = () => {
             <div className="flex items-center">
               {/* Placeholder for the university crest */}
               <span className="absolute w-18 h-18 right-5 top-2">
-                <img src="/src/assets/Logo.svg" alt="LOGO" />
+                <img src="/Logo.svg" alt="LOGO" />
               </span>
             </div>
           </header>
