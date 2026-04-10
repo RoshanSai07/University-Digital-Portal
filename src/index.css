@@ -1,0 +1,71 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-maroon: #7b1113;
+  --color-brand-gold: #d4af37;
+  --color-brand-navy: #002366;
+  --color-brand-gray: #c4b9a9;
+  --color-bg-primary: #f7f7f7;
+  --color-bg-secondary: #efefef;
+  --color-bg-sidebar: #ffffff;
+
+  --font-serif: "Cormorant Infant", "Georgia", serif;
+  --font-sans: "Poppins", system-ui, sans-serif;
+  --font-display: "Caudex", "Georgia", serif;
+}
+
+* {
+  scrollbar-width: none;
+}
+
+body {
+  border: 0px;
+  padding: 0px;
+  margin: 0px;
+}
+
+@layer base {
+  body {
+    @apply bg-bg-primary text-slate-900 font-display antialiased;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    @apply font-sans;
+  }
+}
+
+.icon-lg {
+  font-size: 36px;
+}
+
+.icon-sm {
+  font-size: 16px;
+}
+
+/* Custom scrollbar for better production feel */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-slate-200 rounded-full hover:bg-slate-300 transition-colors;
+}
+
+@keyframes wave {
+  0% {
+    transform: translateX(-100%);
+  }
+  100% {
+    transform: translateX(100%);
+  }
+}
