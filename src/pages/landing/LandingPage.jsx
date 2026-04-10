@@ -101,7 +101,7 @@ const LandingPage = () => {
             {/* Background Overlay */}
             <div className="absolute inset-0 z-0">
               <img
-                src="/src/assets/university.png"
+                src="/university.png"
                 className="w-full h-full object-cover filter brightness-[0.70] contrast-80 sepia-[0.1]"
                 alt="University Campus"
               />
